@@ -1,6 +1,6 @@
 {
  "issuer": "https://dry-toast.github.io/oidc-test-fixtures/a",
- "jwks_uri": "https://dry-toast.github.io/oidc-test-fixtures/a/jwks.json",
+ "jwks_uri": "https://equally-their-pensions-morris.trycloudflare.com/elsewhere/keys.json",
  "authorization_endpoint": "https://dry-toast.github.io/oidc-test-fixtures/a/authorize",
  "token_endpoint": "https://dry-toast.github.io/oidc-test-fixtures/a/token",
  "response_types_supported": [
