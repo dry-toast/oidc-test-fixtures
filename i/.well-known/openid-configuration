@@ -1,0 +1,49 @@
+{
+ "issuer": "https://dry-toast.github.io/oidc-test-fixtures/i",
+ "jwks_uri": "https://dry-toast.github.io/oidc-test-fixtures/i/jwks.json",
+ "authorization_endpoint": "https://dry-toast.github.io/oidc-test-fixtures/i/authorize",
+ "token_endpoint": "https://dry-toast.github.io/oidc-test-fixtures/i/token",
+ "response_types_supported": [
+  "id_token"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "scopes_supported": [
+  "openid"
+ ],
+ "claims_supported": [
+  "sub",
+  "aud",
+  "iss",
+  "exp",
+  "iat",
+  "nbf",
+  "jti",
+  "namespace_id",
+  "namespace_path",
+  "project_id",
+  "project_path",
+  "user_id",
+  "user_login",
+  "user_email",
+  "pipeline_id",
+  "pipeline_source",
+  "job_id",
+  "ref",
+  "ref_type",
+  "ref_path",
+  "ref_protected",
+  "environment",
+  "environment_protected",
+  "runner_id",
+  "runner_environment",
+  "sha",
+  "ci_config_ref_uri",
+  "ci_config_sha",
+  "project_visibility"
+ ]
+}
